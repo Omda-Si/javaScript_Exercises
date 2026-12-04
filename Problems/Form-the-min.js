@@ -4,4 +4,4 @@ function minValue(values) {
   return Number(unique.join(""));
 }
 console.log(minValue([1, 3, 1]));
-console.log(minValue([1, 9, 3, 1, 7, 4, 6, 6, 7] ));
+console.log(minValue([1, 9, 3, 1, 7, 4, 6, 6, 7] ));0
